@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sổ hóa đơn trực tiếp · finance-stream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Sổ hóa đơn trực tiếp</h1>
+      <p class="sub">Hóa đơn ERP chạy qua luật nghiệp vụ và mô hình AI, cập nhật mỗi 2 giây.</p>
+    </div>
+    <div class="status" id="status" role="status">
+      <span class="dot"></span><span id="status-text">Đang kết nối…</span>
+    </div>
+  </header>
+
+  <div class="banner" id="banner" hidden></div>
+
+  <main>
+    <section class="kpis" aria-label="Chỉ số 1 phút gần nhất">
+      <article><span class="label">Doanh thu 1 phút</span><span class="num" id="kpi-rev">–</span></article>
+      <article><span class="label">Hóa đơn 1 phút</span><span class="num" id="kpi-inv">–</span></article>
+      <article><span class="label">Cảnh báo 1 phút</span><span class="num alert" id="kpi-alert">–</span></article>
+      <article><span class="label">Tổng đã xử lý</span><span class="num" id="kpi-total">–</span></article>
+      <article><span class="label">Dịch vụ AI</span><span class="num small" id="kpi-ai">–</span></article>
+    </section>
+
+    <section class="panel">
+      <h2>Doanh thu và cảnh báo, 10 phút gần nhất</h2>
+      <div class="chart"><canvas id="chart"></canvas></div>
+    </section>
+
+    <section class="panel">
+      <h2>Hóa đơn bị gắn cờ</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr>
+            <th>Giờ</th><th>Hóa đơn</th><th>Khách</th><th class="r">Tổng tiền</th><th>Mức</th><th>Lý do</th>
+          </tr></thead>
+          <tbody id="alerts"><tr><td colspan="6" class="empty">Chưa có cảnh báo.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>Dữ liệu mô phỏng cho mục đích demo.</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

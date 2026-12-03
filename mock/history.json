@@ -1,0 +1,365 @@
+{
+  "bucket_seconds": 10,
+  "points": [
+    {
+      "time": "2026-12-02T01:53:51Z",
+      "revenue": 2531.26,
+      "invoices": 22,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:54:01Z",
+      "revenue": 2331.64,
+      "invoices": 16,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:54:11Z",
+      "revenue": 2195.89,
+      "invoices": 21,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:54:21Z",
+      "revenue": 1996.91,
+      "invoices": 22,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:54:31Z",
+      "revenue": 1753.79,
+      "invoices": 16,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:54:41Z",
+      "revenue": 2061.69,
+      "invoices": 24,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:54:51Z",
+      "revenue": 1699.22,
+      "invoices": 15,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T01:55:01Z",
+      "revenue": 1515.45,
+      "invoices": 22,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:55:11Z",
+      "revenue": 1774.45,
+      "invoices": 18,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:55:21Z",
+      "revenue": 2225.96,
+      "invoices": 16,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:55:31Z",
+      "revenue": 1857.91,
+      "invoices": 17,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T01:55:41Z",
+      "revenue": 2283.84,
+      "invoices": 22,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T01:55:51Z",
+      "revenue": 2527.94,
+      "invoices": 21,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:56:01Z",
+      "revenue": 1825.24,
+      "invoices": 23,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:56:11Z",
+      "revenue": 1576.98,
+      "invoices": 18,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:56:21Z",
+      "revenue": 1646.63,
+      "invoices": 21,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:56:31Z",
+      "revenue": 2065.36,
+      "invoices": 20,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:56:41Z",
+      "revenue": 1645.64,
+      "invoices": 25,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:56:51Z",
+      "revenue": 2208.51,
+      "invoices": 18,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:57:01Z",
+      "revenue": 2419.84,
+      "invoices": 24,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:57:11Z",
+      "revenue": 2430.38,
+      "invoices": 15,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:57:21Z",
+      "revenue": 1616.87,
+      "invoices": 20,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:57:31Z",
+      "revenue": 2578.54,
+      "invoices": 24,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:57:41Z",
+      "revenue": 2585.16,
+      "invoices": 22,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T01:57:51Z",
+      "revenue": 1583.79,
+      "invoices": 17,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:58:01Z",
+      "revenue": 2462.54,
+      "invoices": 24,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:58:11Z",
+      "revenue": 1920.17,
+      "invoices": 16,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:58:21Z",
+      "revenue": 2437.78,
+      "invoices": 24,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:58:31Z",
+      "revenue": 2392.47,
+      "invoices": 25,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:58:41Z",
+      "revenue": 1799.81,
+      "invoices": 18,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:58:51Z",
+      "revenue": 2556.06,
+      "invoices": 18,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T01:59:01Z",
+      "revenue": 1698.11,
+      "invoices": 19,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T01:59:11Z",
+      "revenue": 1737.57,
+      "invoices": 23,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:59:21Z",
+      "revenue": 1670.6,
+      "invoices": 23,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T01:59:31Z",
+      "revenue": 2505.81,
+      "invoices": 17,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:59:41Z",
+      "revenue": 1847.59,
+      "invoices": 17,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T01:59:51Z",
+      "revenue": 1673.06,
+      "invoices": 23,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T02:00:01Z",
+      "revenue": 2424.25,
+      "invoices": 19,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T02:00:11Z",
+      "revenue": 1641.18,
+      "invoices": 16,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:00:21Z",
+      "revenue": 1582.85,
+      "invoices": 17,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:00:31Z",
+      "revenue": 2164.46,
+      "invoices": 17,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:00:41Z",
+      "revenue": 2239.33,
+      "invoices": 21,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T02:00:51Z",
+      "revenue": 1901.24,
+      "invoices": 15,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:01:01Z",
+      "revenue": 1611.52,
+      "invoices": 20,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:01:11Z",
+      "revenue": 2470.41,
+      "invoices": 16,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:01:21Z",
+      "revenue": 1588.54,
+      "invoices": 23,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:01:31Z",
+      "revenue": 1511.23,
+      "invoices": 24,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:01:41Z",
+      "revenue": 1796.53,
+      "invoices": 23,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:01:51Z",
+      "revenue": 1604.16,
+      "invoices": 22,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:02:01Z",
+      "revenue": 2022.29,
+      "invoices": 18,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:02:11Z",
+      "revenue": 1841.43,
+      "invoices": 25,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:02:21Z",
+      "revenue": 2088.46,
+      "invoices": 21,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T02:02:31Z",
+      "revenue": 1817.37,
+      "invoices": 21,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T02:02:41Z",
+      "revenue": 2354.88,
+      "invoices": 23,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:02:51Z",
+      "revenue": 1781.48,
+      "invoices": 20,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:03:01Z",
+      "revenue": 1798.75,
+      "invoices": 19,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:03:11Z",
+      "revenue": 2382.4,
+      "invoices": 15,
+      "alerts": 2
+    },
+    {
+      "time": "2026-12-02T02:03:21Z",
+      "revenue": 2246.3,
+      "invoices": 22,
+      "alerts": 1
+    },
+    {
+      "time": "2026-12-02T02:03:31Z",
+      "revenue": 2430.18,
+      "invoices": 24,
+      "alerts": 0
+    },
+    {
+      "time": "2026-12-02T02:03:41Z",
+      "revenue": 2236.94,
+      "invoices": 23,
+      "alerts": 0
+    }
+  ]
+}
